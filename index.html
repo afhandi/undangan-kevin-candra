@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kevin & Candra — Undangan Pernikahan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- AUDIO GLOBAL (persist antar section karena kita show/hide) -->
+  <audio id="bgAudio" loop src="musik.mp3"></audio>
+
+  <!-- floral moving background (paling belakang) -->
+  <div class="flower-layer layer1"></div>
+  <div class="flower-layer layer2"></div>
+
+  <!-- top controls: play/pause + share -->
+  <div class="top-controls">
+    <button id="audioToggle" class="icon-btn" aria-label="Toggle audio">▶️</button>
+    <button id="copyLinkBtn" class="icon-btn" title="Salin link undangan">🔗</button>
+    <button id="shareWA" class="icon-btn" title="Bagikan lewat WhatsApp">💬</button>
+  </div>
+
+  <!-- COVER -->
+  <section id="cover" class="page">
+    <div class="inner">
+      <div class="foto-mempelai-wrapper">
+    <img src="foto-kamu.jpg" alt="Foto Mempelai" class="foto-mempelai">
+</div>
+      <h3 class="muted">The Wedding Of</h3>
+      <h1 class="title">Kevin & Candra</h1>
+      <p class="subtitle">Dengan segala kerendahan hati, kami mempersembahkan
+        sebuah undangan untuk mengiringi langkah kami memasuki babak baru kehidupan.
+      </p>
+      <p> Semoga kehadiran Anda menjadi pelengkap kebahagiaan kami.</p>
+      <div class="tamu-box">
+  <p class="tamu-title">Kepada Yth:</p>
+  <p id="tamu-nama" class="tamu-nama">Tamu Undangan</p>
+</div>
+
+
+      <button id="openInvitation" class="btnPrimary">Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- OPENING + MEMPELAI (digabung) -->
+  <section id="openingMempelai" class="page hidden">
+    <div class="opening-wrapper">
+      <h2 class="arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</h2>
+      <p class="lead">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+      <p class="lead small">Dengan memohon rahmat serta ridho Allah SWT, kami bermaksud menyampaikan kabar bahagia mengenai pernikahan putra-putri kami. Merupakan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i
+        berkenan hadir dan memberikan doa restu bagi kami di hari yang bahagia ini.
+      </p>
+    </div>
+
+    <div class="pengantin-container">
+      <div class="pengantin mempelai-pria">
+        <div class="polaroid"></div>
+        <img src="mempelai-pria.jpg" alt="Mempelai Pria" class="foto-pengantin" />
+        <div class="teks-pengantin">
+          <h3>Kevin Delfha Afhandi, S.Sos</h3>
+          <p class="muted">Putra dari Bapak Suparno & Ibu Santi</p>
+        </div>
+      </div>
+
+      <div class="pengantin mempelai-wanita">
+        <div class="polaroid"></div>
+        <img src="mempelai-wanita.jpg" alt="Mempelai Wanita" class="foto-pengantin" />
+        <div class="teks-pengantin">
+          <h3>Tri Candra Wati, S.Sos</h3>
+          <p class="muted">Putri dari Bapak Kibung & Almh. Ibu Mesinah</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions-row">
+    </div>
+  </section>
+
+  <!-- LOVE STORY timeline -->
+  <section id="loveStoryPage" class="page hidden">
+    <h1>Our Love Story</h1>
+    <p class="subtitle">Perjalanan panjang penuh doa & cinta</p>
+
+    <div class="timeline">
+      <div class="story-polaroid">
+    <img src="ls-1.jpg" alt="">
+        <div class="caption">2020 — Pertama Bertemu</div>
+        <div class="caption">Semua bermula dari perkenalan biasa via chat Wa. Kemudian waktu mempertemukan kita di Kampus UIN Suska.
+          Kami hanya beda satu tingkat di fakultas dan Jurusan yang sama.
+        </div>
+      </div>
+      </div>
+
+      <div class="story-polaroid">
+        <img src="ls-2.jpg" class="story-photo" alt="Mulai serius" />
+        <div class="story-text">
+          <div class="caption">💖 2024 — Mulai Serius</div>
+        <div class="caption">Dari percakapan yang hangat hingga doa-doa yang diam-diam dipanjatkan, kami belajar 
+          bahwa saling menjaga dan menghargai adalah kunci untuk melangkah lebih jauh. Perjalanan ini adalah tentang
+          tumbuh bersama, bukan hanya berjalan berdampingan.
+        </div>
+        </div>
+      </div>
+
+      <div class="story-polaroid">
+        <img src="ls-3.jpg" class="story-photo" alt="Menuju pernikahan" />
+        <div class="story-text">
+          <div class="caption">💍 2026 — Menuju Pernikahan</div>
+        <div class="caption">Hingga akhirnya, dengan restu keluarga dan keberanian untuk melangkah, kami 
+          mengikat komitmen bahwa kisah ini layak diperjuangkan hingga ke jenjang halal.
+        Dan hari itu kini semikin dekat hari dimana kami mengikrarkan janji suci sebagai pasangan seumur hidup.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions-row">
+    </div>
+  </section>
+
+  <!-- ACARA -->
+  <section id="acaraPage" class="page hidden">
+    <h1>Akad Nikah</h1>
+    <p><strong>Sabtu, 02 Mei 2026</strong></p>
+    <p>Pukul 09.00 WIB – Selesai</p>
+    <p>Bertempat di Kediaman Mempelai Wanita</p>
+
+<h1>Resepsi Pernikahan</h1>
+    <p><strong>Sabtu, 02 Mei 2026</strong></p>
+    <p>Pukul 11.00 WIB – Selesai</p>
+    <p>Bertempat di Kediaman Mempelai Wanita</p>
+<p class="subtitle">Merupakan kebahagiaan yang tiada terkira bagi kami 
+  apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan restu serta menjadi bagian dari awal perjalanan hidup kami
+</p>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="locationPage" class="page hidden">
+    <h1>Lokasi Acara</h1>
+    <p class="subtitle">Kami menanti kehadiran Bapak/Ibu/Saudara/i</p>
+
+    <div class="alamat-box">
+      <h4>📍 Lapangan Bola Kp 1</h4>
+      <p>Belakang SMPN 3 LUHAK NAN DUO</p>
+    </div>
+
+    <div class="maps-container">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1994.909104916385!2d99.79427561580648!3d0.0134853618681823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x302a7f250c87d2af%3A0xb0af1775014d01a7!2sKec.%20Luhak%20Nan%20Duo%2C%20Kabupaten%20Pasaman%20Barat%2C%20Sumatera%20Barat!5e0!3m2!1sid!2sid!4v1765511939451!5m2!1sid!2sid"
+    style="width: 100%; height: 300px; border: 0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+
+
+
+  <!-- RSVP -->
+  <section id="rsvpPage" class="page hidden">
+    <h1>Konfirmasi Kehadiran</h1>
+    <p class="lead">Mohon isi kehadiran Anda</p>
+
+    <div class="form-box">
+  <input type="text" id="rsvpName" placeholder="Nama Lengkap" />
+
+  <select id="rsvpAttend">
+    <option value="">Apakah Anda akan hadir?</option>
+    <option value="Hadir">Hadir</option>
+    <option value="Tidak Hadir">Tidak Hadir</option>
+  </select>
+
+  <input type="number" id="rsvpJumlah" min="1" value="1" />
+
+  <textarea id="rsvpPesan" placeholder="Ucapan/Doa untuk mempelai (opsional)"></textarea>
+
+  <button id="sendRSVP" class="btnPrimary">Kirim RSVP & Buka WhatsApp</button>
+
+  <div id="rsvpStatus"></div>
+</div>
+
+  </section>
+
+  <!-- GIFT (A: Nomor rekening; C: e-wallet) -->
+  <section id="giftPage" class="page hidden">
+    <h1>Wedding Gift</h1>
+    <p class="lead">Bagi keluarga dan sahabat yang ingin berbagi tanda kasih.</p>
+
+    <div class="gift-box">
+      <h4>Bank / Rekening</h4>
+      <p><strong>BRI — 545401021305534</strong></p>
+      <p>A.N Tri Candra Wati</p>
+
+      <hr />
+
+      <h4>E-Wallet</h4>
+      <p><strong>DANA — 082383698061</strong></p>
+      <p>A.N Kevin Delfha Afhandi</p>
+      <p class="lead">Keberkahan dan doa restu Anda sudah lebih dari cukup bagi kami. Terimakasih atas perhatian dan kebaikan hati anda.</p>
+    </div>
+
+  </section>
+
+  <!-- CLOSING -->
+  <section id="closingPage" class="page hidden">
+    <h1>Terima Kasih</h1>
+    <p class="lead">Terima kasih telah menjadi bagian dari perjalanan kami,
+baik melalui doa, dukungan, maupun kehadiran. Semoga Allah SWT melimpahkan keberkahan kepada kita semua
+dan menjadikan pernikahan ini sebagai jalan menuju keluarga yang sakinah,
+mawaddah, wa rahmah.</p>
+<p class="lead">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+    <div class="actions-row">
+      <button id="toCover" class="btnGhost">Kembali ke Awal</button>
+      <button id="shareFinalWA" class="btnPrimary">Bagikan Undangan via WhatsApp</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+  const params = new URLSearchParams(window.location.search);
+  const tamu = params.get("to");
+
+  if (tamu) {
+    document.getElementById("tamu-nama").textContent =
+      decodeURIComponent(tamu.replace(/\+/g, " "));
+  }
+</script>
+</body>
+</html>

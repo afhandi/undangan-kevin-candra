@@ -1,0 +1,385 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f8f4f0;
+    overflow-x: hidden;
+}
+
+/* PAGE */
+.page {
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* BTN FIX */
+.btnPrimary {
+    padding: 12px 24px;
+    border: none;
+    background: #b77b50;
+    color: #fff;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.btnGhost {
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid #b77b50;
+    border-radius: 12px;
+    color: #b77b50;
+    cursor: pointer;
+}
+
+/* QRIS */
+.qris {
+    width: 55%;
+    margin: 20px auto;
+}
+
+/* MAP */
+.maps-container iframe {
+    width: 100%;
+    height: 280px;
+    border-radius: 14px;
+    border: none;
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* BUNGA BACKGROUND */
+.flower-layer {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.15;
+    background-repeat: repeat;
+    background-size: cover;
+}
+
+.layer1 {
+    background-image: url("ornamen1.png");
+    animation: float1 18s infinite linear;
+}
+
+.layer2 {
+    background-image: url("ornamen2.png");
+    animation: float2 25s infinite linear;
+}
+
+@keyframes float1 {
+    from { background-position: 0 0; }
+    to { background-position: 1000px 0; }
+}
+
+@keyframes float2 {
+    from { background-position: 0 0; }
+    to { background-position: -1000px 0; }
+}
+/* ===========================
+   FOTO MEMPELAI — PREMIUM AESTHETIC
+   =========================== */
+.foto-pengantin {
+    width: 78%;
+    max-width: 320px;                /* biar proporsional di HP */
+    aspect-ratio: 3/4;               /* bentuk portrait mewah */
+    object-fit: cover;
+    border-radius: 18px;             /* elegant rounded */
+    overflow: hidden;
+
+    /* soft luxury shadow */
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.12),
+        0 4px 10px rgba(0, 0, 0, 0.06);
+
+    border: 3px solid rgba(255, 255, 255, 0.6); /* framing premium */
+    background: #fff;
+    margin: 20px auto;
+
+    /* animasi halus */
+    transition: transform 0.35s ease, box-shadow 0.3s ease;
+}
+
+.foto-pengantin:hover {
+    transform: scale(1.03);
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18),
+        0 8px 20px rgba(0, 0, 0, 0.10);
+}
+/* ===========================
+   POLAROID STYLE — MEMPELAI
+   =========================== */
+.polaroid {
+    background: #ffffff;
+    padding: 14px 14px 26px; /* bagian bawah lebih panjang = polaroid look */
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow:
+        0 8px 18px rgba(0,0,0,0.12),
+        0 4px 8px rgba(0,0,0,0.08);
+    margin: 25px auto;
+    text-align: center;
+    max-width: 320px;
+    transition: transform 0.25s ease;
+    border: 1px solid #eee;
+}
+
+.polaroid:hover {
+    transform: rotate(1.6deg) scale(1.02);
+}
+
+.polaroid img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Caption Polaroid */
+.polaroid .caption {
+    font-family: "Dancing Script", cursive;
+    font-size: 20px;
+    color: #444;
+    margin-top: 10px;
+}
+/* ===========================
+   LOVE STORY POLAROID STYLE
+   =========================== */
+.story-polaroid {
+    background: #fff;
+    padding: 12px 12px 22px;
+    border-radius: 10px;
+    display: inline-block;
+    margin: 30px auto;
+    box-shadow:
+        0 10px 20px rgba(0,0,0,0.12),
+        0 4px 10px rgba(0,0,0,0.07);
+    border: 1px solid #ececec;
+    max-width: 360px;
+    transition: transform 0.25s ease;
+}
+
+.story-polaroid:hover {
+    transform: rotate(-1.2deg) scale(1.03);
+}
+
+.story-polaroid img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.story-polaroid .caption {
+    font-family: "Dancing Script", cursive;
+    font-size: 18px;
+    margin-top: 9px;
+    color: #505050;
+}
+/* ================================
+   PREMIUM RSVP SECTION
+   ================================ */
+
+#rsvpPage {
+    background: url('bg-rsvp.jpg') center/cover no-repeat fixed; 
+    padding: 60px 20px;
+}
+
+#rsvpPage h1 {
+    font-size: 32px;
+    margin-bottom: 6px;
+    color: #3e2e1f;
+}
+
+#rsvpPage .lead {
+    color: #6b5a4a;
+    margin-bottom: 30px;
+}
+
+/* CARD PREMIUM */
+.form-box {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(6px);
+    padding: 28px 24px;
+    border-radius: 18px;
+    max-width: 420px;
+    width: 100%;
+    margin: auto;
+    box-shadow: 
+        0 8px 25px rgba(0, 0, 0, 0.12),
+        0 4px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* INPUT PREMIUM */
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #d6cfc7;
+    font-size: 15px;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+    border-color: #b58a64;
+    box-shadow: 0 0 0 2px rgba(181, 138, 100, 0.2);
+    outline: none;
+}
+
+/* TEXTAREA */
+.form-box textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* BUTTON PREMIUM */
+.btnPrimary {
+    width: 100%;
+    background: linear-gradient(135deg, #b77b50, #9e643f);
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 14px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: 0.25s ease;
+}
+
+.btnPrimary:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 18px rgba(183, 123, 80, 0.28);
+}
+
+#rsvpStatus {
+    text-align: center;
+    font-size: 13px;
+    color: #6a5a50;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+}
+.maps-container {
+  width: 100%;
+  height: 300px;
+}
+.maps-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+body {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+h1, h2, h3, .judul-nama {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+.nama-pengantin {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    letter-spacing: 1px;
+}
+.tamu-box {
+  max-width: 150px;
+  margin: 25px auto 20px auto;
+  padding: 15px 25px;
+  
+  border: 1.5px solid rgba(255, 215, 0, 0.8); /* gold */
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.08); /* transparan mewah */
+  backdrop-filter: blur(6px);
+
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  
+  animation: fadeInBox 1s ease forwards;
+}
+
+.tamu-title {
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+  color: #db9f06; /* brown soft */
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+.tamu-nama {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #e97006;
+  letter-spacing: 1px;
+}
+
+/* animation */
+@keyframes fadeInBox {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.foto-mempelai-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.foto-mempelai {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%; /* bikin bulat premium */
+    
+    border: 3px solid #d9a441; /* gold */
+    padding: 4px;
+    background: linear-gradient(135deg, #fff8e1, #f6e2a7);
+    
+    box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease;
+}
+
+/* animasi hover */
+.foto-mempelai:hover {
+    transform: scale(1.04);
+}
+
+
